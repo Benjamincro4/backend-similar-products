@@ -1,0 +1,14 @@
+server:
+  port: 5000
+
+app:
+  mocksBaseUrl: "http://localhost:3001"
+  client:
+    connectTimeoutMs: 1000
+    responseTimeoutMs: 2000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
